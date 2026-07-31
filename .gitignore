@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+portfolio/node_modules/
+
+# Production build
+dist/
+portfolio/dist/
+
+# Env & Logs
+*.log
+.env
+.env.local
+.env.*.local
+
+# IDE & System
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

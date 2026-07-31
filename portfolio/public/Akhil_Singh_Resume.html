@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akhil Singh Resume</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #07101f;
+        --panel: rgba(13, 24, 44, 0.92);
+        --border: rgba(148, 163, 184, 0.18);
+        --text: #dbe6ff;
+        --muted: #8ea0c2;
+        --accent: #5b8cff;
+        --accent-2: #22d3ee;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background:
+          radial-gradient(circle at top left, rgba(91, 140, 255, 0.16), transparent 30%),
+          radial-gradient(circle at 90% 10%, rgba(34, 211, 238, 0.12), transparent 28%),
+          var(--bg);
+        color: var(--text);
+        line-height: 1.55;
+      }
+      .page {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 32px 20px 40px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 28px;
+      }
+      h1, h2, h3 { margin: 0; }
+      h1 { font-size: 2.4rem; }
+      h2 { margin-top: 28px; font-size: 1.15rem; text-transform: uppercase; letter-spacing: .15em; color: var(--muted); }
+      .title { margin-top: 8px; color: var(--accent-2); font-weight: 700; }
+      .meta { margin-top: 14px; color: var(--muted); }
+      ul { margin: 12px 0 0; padding-left: 20px; }
+      li + li { margin-top: 6px; }
+      .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+      .muted { color: var(--muted); }
+      .label { display: inline-block; margin-top: 6px; font-size: 0.92rem; color: var(--muted); }
+      .tag-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+      .tag { padding: 8px 12px; border: 1px solid var(--border); border-radius: 999px; color: var(--text); }
+      .divider { height: 1px; background: var(--border); margin: 24px 0; }
+      @media (max-width: 720px) {
+        h1 { font-size: 1.9rem; }
+        .two-col { grid-template-columns: 1fr; }
+        .card { padding: 20px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <h1>Akhil Singh</h1>
+        <div class="title">Software Engineer | MERN Stack Developer</div>
+        <div class="meta">New Delhi, India</div>
+        <div class="meta">Phone: +91-9560235669 | Email: akhilll.2503@gmail.com</div>
+        <h2>Education</h2>
+        <strong>Don Bosco Institute Of Technology</strong>
+        <div class="label">Bachelor of Computer Application, 2024–2027, New Delhi</div>
+        <br />
+        <strong>St. Columbus School</strong>
+        <div class="label">Class XII (CBSE), 2023–2024, Faridabad, Haryana</div>
+        <br />
+        <strong>St. Columbus School</strong>
+        <div class="label">Class X (CBSE), 2021–2022, Faridabad, Haryana</div>
+        <div class="two-col">
+          <div>
+            <h2>Technical Skills</h2>
+            <div class="tag-row">
+              <span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Python</span>
+              <span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Postman</span><span class="tag">IntelliJ IDEA</span>
+              <span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">Spring Boot</span>
+              <span class="tag">MongoDB</span><span class="tag">MySQL</span>
+            </div>
+          </div>
+          <div>
+            <h2>Experience</h2>
+            <strong>CodexIntern</strong>
+            <div class="label">Front-End Development Internship | 08/2025 – 09/2025 | New Delhi, India</div>
+            <ul>
+              <li>Worked as a front-end development intern focusing on building responsive and user-friendly web interfaces.</li>
+            </ul>
+          </div>
+        </div>
+        <h2>Projects</h2>
+        <strong>Ecommerce Website</strong>
+        <ul>
+          <li>Developed a full-stack E-Commerce Website using React.js and Node.js, featuring product browsing, cart management, and order processing.</li>
+          <li>Implemented secure JWT-based Authentication Authorization and integrated Razorpay Payment Gateway for online transactions.</li>
+        </ul>
+        <div class="divider"></div>
+        <strong>EvalMeet</strong>
+        <ul>
+          <li>Developed a full-stack interview platform using Spring Boot, React, PostgreSQL, and WebRTC.</li>
+          <li>Implemented real-time video calling and live chat for seamless interview communication.</li>
+          <li>Integrated a DSA coding assessment module for technical interviews.</li>
+        </ul>
+        <h2>Certifications</h2>
+        <ul>
+          <li>Front-end Development Virtual Internship</li>
+          <li>Deloitte Australia - Data Analytics Job Simulation</li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
